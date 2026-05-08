@@ -1,0 +1,151 @@
+:root {
+    --bg: #f0f0f0;
+    --neon-yellow: #faff00;
+    --neon-pink: #ff00ff;
+    --neon-blue: #00e5ff;
+    --black: #000000;
+    --white: #ffffff;
+}
+
+body {
+    background-color: var(--bg);
+    /* Fundo estilo papel quadriculado */
+    background-image: radial-gradient(#ccc 1px, transparent 1px);
+    background-size: 20px 20px;
+    font-family: 'Open Sans', sans-serif;
+    color: var(--black);
+    padding: 20px;
+}
+
+h1, h2, h3, .nav-btn, .tag, .btn-action {
+    font-family: 'Bangers', cursive;
+    letter-spacing: 2px;
+}
+
+.sketch-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Header Estilo HQ */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--neon-blue);
+    padding: 20px;
+    border: 4px solid var(--black);
+    box-shadow: 10px 10px 0px var(--black);
+    margin-bottom: 40px;
+    transform: rotate(-1deg);
+}
+
+.logo span {
+    color: var(--neon-pink);
+    -webkit-text-stroke: 1px var(--black);
+}
+
+/* Layout */
+.grid-layout {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 40px;
+}
+
+/* Card de Personagem */
+.char-card {
+    background: var(--white);
+    border: 4px solid var(--black);
+    padding: 20px;
+    box-shadow: 8px 8px 0px var(--black);
+    height: fit-content;
+    position: sticky;
+    top: 20px;
+}
+
+.sketch-avatar {
+    background: var(--neon-yellow);
+    border: 4px solid var(--black);
+    margin-bottom: 15px;
+    transform: rotate(2deg);
+}
+
+.sketch-avatar img {
+    width: 100%;
+    display: block;
+}
+
+/* Feed e Posts */
+.comic-post {
+    background: var(--white);
+    border: 5px solid var(--black);
+    padding: 25px;
+    margin-bottom: 40px;
+    box-shadow: 12px 12px 0px var(--neon-pink);
+    position: relative;
+    transition: 0.2s;
+}
+
+.comic-post:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: 16px 16px 0px var(--black);
+}
+
+.yellow-bg {
+    background: var(--neon-yellow);
+    box-shadow: 12px 12px 0px var(--neon-blue);
+}
+
+.tag {
+    background: var(--black);
+    color: var(--white);
+    padding: 5px 15px;
+    font-size: 1.2rem;
+    display: inline-block;
+    margin-bottom: 10px;
+    transform: skew(-10deg);
+}
+
+.scribble-img {
+    border: 4px solid var(--black);
+    margin: 15px 0;
+    overflow: hidden;
+}
+
+.scribble-img img {
+    width: 100%;
+    display: block;
+    filter: grayscale(0.2) contrast(1.2);
+}
+
+/* Botões Estilo "Cartoon" */
+.btn-action {
+    background: var(--white);
+    border: 3px solid var(--black);
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    margin-right: 10px;
+    box-shadow: 4px 4px 0px var(--black);
+    transition: 0.1s;
+}
+
+.btn-action:active {
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0px var(--black);
+}
+
+.like:hover {
+    background: var(--neon-pink);
+    color: white;
+}
+
+.comment:hover {
+    background: var(--neon-blue);
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .grid-layout { grid-template-columns: 1fr; }
+    .char-card { position: relative; margin-bottom: 20px; }
+}
